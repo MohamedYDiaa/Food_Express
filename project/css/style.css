@@ -1,0 +1,1124 @@
+/* =====================================================
+   BASE
+   ===================================================== */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 80px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #fff8f0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+/* =====================================================
+   HEADER
+   ===================================================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    height: 80px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 3px solid gold;
+    background-color: rgba(179, 15, 15, 0.7);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
+/* =====================================================
+ Logo 
+=====================================================*/
+.logo img {
+    display: block;
+    height: 55px;
+    width: auto;
+    border-radius: 12px;
+    transition: transform 0.4s;
+}
+
+.logo img:hover {
+    transform: rotate(-8deg) scale(1.1);
+}
+
+/*=====================================================
+Home icon
+ =====================================================*/
+.home {
+    font-size: 24px;
+    color: white;
+}
+
+.home:hover {
+    color: gold;
+}
+
+/* =====================================================
+ Search 
+===================================================== */
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-box i {
+    position: absolute;
+    top: 13px;
+    left: 16px;
+    color: #b30000;
+}
+
+.search-box input {
+    width: 100%;
+    height: 42px;
+    padding-left: 42px;
+    border: none;
+    border-radius: 50px;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+}
+
+nav {
+    margin-left: auto;
+}
+
+.links-head {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.links-head a:hover {
+    color: gold;
+}
+
+.links-head>li>a {
+    position: relative;
+}
+
+.links-head>li>a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: gold;
+    transition: width 0.3s;
+}
+
+.links-head>li>a:hover::after {
+    width: 100%;
+}
+
+/* =====================================================
+Dropdown menu 
+===================================================== */
+.lists {
+    position: relative;
+    padding: 28px 0;
+}
+
+.menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 140px;
+    list-style: none;
+    background-color: white;
+    border-top: 3px solid gold;
+}
+
+.lists:hover .menu {
+    display: block;
+}
+
+.menu li {
+    display: block;
+}
+
+.menu a {
+    display: block;
+    padding: 10px 18px;
+    color: #333;
+}
+
+.menu a:hover {
+    background-color: #b30000;
+    color: white;
+    border-radius: 10px;
+}
+
+/*=====================================================
+ Sign up
+===================================================== */
+.signup {
+    margin-left: 10px;
+    padding: 11px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #b30000;
+    background-color: gold;
+    border: 2px solid gold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s, color 0.3s;
+}
+
+.signup:hover {
+    background-color: #b30000;
+    color: gold;
+    transform: scale(1.08) rotate(-2deg);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+.hero {
+    height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    background-color: #8b0000;
+    background-image: url(../images/foot2.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    padding: 80px 8% 0;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-text h1 {
+    margin-bottom: 20px;
+    font-size: 70px;
+    line-height: 1.1;
+    color: gold;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text h1 span {
+    color: #b30000;
+}
+
+.hero-text p {
+    margin-bottom: 30px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+.hero-text strong {
+    color: gold;
+}
+
+.hero-text strong span {
+    color: #b30000;
+}
+
+/* =====================================================
+ Hero buttons
+===================================================== */
+.btn {
+    display: inline-block;
+    padding: 18px 30px;
+    margin-right: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    transform: scale(1.08) rotate(-2deg);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.btn-white {
+    color: #333;
+    background-color: white;
+}
+
+.btn-white:hover {
+    background-color: gold;
+}
+
+.btn-red {
+    color: white;
+    background-color: #b30000;
+}
+
+.btn-red:hover {
+    background-color: white;
+    color: #b30000;
+}
+
+/* =====================================================
+   SHARED 
+   ===================================================== */
+.gallery-info {
+    padding: 60px 8%;
+    background-color: #fff8f0;
+}
+
+.section-title {
+    margin-bottom: 0;
+    font-size: 35px;
+    text-align: center;
+    color: #b30000;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.line {
+    display: block;
+    height: 4px;
+    width: 80px;
+    margin: 6px auto 40px;
+    background-color: gold;
+    border-radius: 2px;
+}
+
+
+/* =====================================================
+   WHY CHOOSE US 
+   ===================================================== */
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.food-card {
+    width: 33.33%;
+    padding-bottom: 25px;
+    overflow: hidden;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: 0.4s;
+}
+
+.food-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    margin: 20px 0 10px;
+    color: #b30000;
+}
+
+.food-card p {
+    padding: 0 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.food-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 22px;
+    text-decoration: none;
+    color: white;
+    background-color: #b30000;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.food-card a:hover {
+    background-color: gold;
+    color: black;
+}
+
+
+/* =====================================================
+   FEATURED DISHES (gallery)
+   ===================================================== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h4 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: gold;
+}
+
+.gallery-overlay h4 span {
+    color: #b30000;
+}
+
+.gallery-overlay p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.gallery-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.gallery-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+    color: #333;
+    background-color: white;
+    border-radius: 6px;
+}
+
+.gallery-icons a:hover {
+    background-color: gold;
+}
+
+
+/* =====================================================
+   WHAT WE OFFER
+   ===================================================== */
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.offer-box {
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #b30000;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    outline: none;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.offer-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(179, 0, 0, 0.35);
+}
+
+
+.offer-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: #b30000;
+    z-index: 0;
+    transition: width 0.5s ease, height 0.5s ease;
+}
+
+.offer-box:focus::before {
+    width: 100%;
+    height: 100%;
+}
+
+.offer-head {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    transition: color 0.5s ease;
+}
+
+.offer-head i {
+    margin-top: 2px;
+    font-size: 24px;
+    color: #b30000;
+    transition: color 0.5s ease;
+}
+
+.offer-head h3 {
+    font-size: 18px;
+    color: #222;
+    transition: color 0.5s ease;
+}
+
+.offer-box p {
+    position: relative;
+    z-index: 1;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    transition: color 0.5s ease;
+}
+
+.offer-box:focus i,
+.offer-box:focus h3 {
+    color: gold;
+}
+
+.offer-box:focus p {
+    color: white;
+}
+
+
+/* =====================================================
+   ABOUT US
+   ===================================================== */
+.about-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-title {
+    text-align: left;
+}
+
+.about-line {
+    margin: 6px 0 25px;
+}
+
+.about-desc {
+    margin-bottom: 25px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #666;
+}
+
+.about-desc strong {
+    color: gold;
+}
+
+.about-desc strong span {
+    color: #b30000;
+}
+
+.about-list {
+    list-style: none;
+}
+
+.about-list li {
+    margin-bottom: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+.about-list i {
+    margin-right: 8px;
+    color: #b30000;
+}
+
+.about-img {
+    width: 40%;
+    perspective: 900px;
+}
+
+.about-img img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.6s;
+}
+
+.about-img img:hover {
+    transform: rotateY(-12deg) scale(1.04);
+}
+
+
+/* =====================================================
+   STATS
+   ===================================================== */
+.stats {
+    height: 290px;
+    background-image: url(../images/img-ownar.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.stats-overlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 8%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.stat-item {
+    text-align: center;
+    color: white;
+    transition: transform 0.4s;
+}
+
+.stat-item:hover {
+    transform: scale(1.12);
+}
+
+.stat-item i {
+    margin-bottom: 10px;
+    font-size: 40px;
+    color: gold;
+    transition: transform 0.6s;
+}
+
+.stat-item:hover i {
+    transform: rotateY(360deg);
+}
+
+.stat-item h3 {
+    margin-bottom: 4px;
+    font-size: 28px;
+}
+
+.stat-item p {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   MEAL DEALS
+   ===================================================== */
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.price-card {
+    position: relative;
+    overflow: hidden;
+    width: 280px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid #b30000;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    outline: none;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+.price-card:hover {
+    transform: perspective(800px) rotateX(6deg) rotateY(-10deg) translateY(-10px);
+    box-shadow: 15px 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* الخلفية الحمرا اللي بتطلع من تحت عند الضغط */
+.price-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #b30000;
+    z-index: 0;
+    transition: height 0.6s ease;
+}
+
+.price-card:focus::before {
+    height: 100%;
+}
+
+.price-card>* {
+    position: relative;
+    z-index: 1;
+}
+
+.price-card h3 {
+    margin-bottom: 20px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #b30000;
+    transition: color 0.6s ease;
+}
+
+.price-circle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 25px;
+    border: 2px solid #b30000;
+    border-radius: 50%;
+    transition: border-color 0.6s ease;
+}
+
+.price-circle strong {
+    font-size: 26px;
+    color: #222;
+    transition: color 0.6s ease;
+}
+
+.price-circle span {
+    font-size: 11px;
+    color: #666;
+    transition: color 0.6s ease;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.price-card li {
+    margin-bottom: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    transition: color 0.6s ease;
+}
+
+.price-btn {
+    display: inline-block;
+    padding: 8px 28px;
+    font-size: 14px;
+    color: #b30000;
+    background-color: white;
+    border: 2px solid #b30000;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.price-btn:hover {
+    background-color: gold;
+    color: black;
+    border-color: gold;
+}
+
+.price-card:focus h3,
+.price-card:focus .price-circle strong {
+    color: gold;
+}
+
+.price-card:focus .price-circle span,
+.price-card:focus li {
+    color: white;
+}
+
+.price-card:focus .price-circle {
+    border-color: gold;
+}
+
+
+/* =====================================================
+   TEAM BANNER 
+   ===================================================== */
+.team {
+    background-image: url(../images/img-ownar.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.team-overlay {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 80px;
+    padding: 80px 8%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.team-member {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    width: 380px;
+    color: white;
+}
+
+.team-member img {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border: 3px solid gold;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    transition: transform 0.8s;
+}
+
+.team-member:hover img {
+    transform: rotate(360deg) scale(1.1);
+}
+
+.member-info h3 {
+    font-size: 22px;
+    color: white;
+}
+
+.member-info span {
+    display: block;
+    margin: 4px 0 12px;
+    font-size: 15px;
+    font-weight: bold;
+    color: gold;
+}
+
+.member-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #eee;
+}
+
+.member-info p strong {
+    color: gold;
+}
+
+.member-info p strong span {
+    color: #b30000;
+}
+
+
+/* =====================================================
+   OUR TEAM 
+   ===================================================== */
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.member-card {
+    width: 260px;
+    padding: 12px 12px 20px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    outline: none;
+    transition: background-color 0.4s, transform 0.5s, box-shadow 0.5s;
+}
+
+.member-card:hover {
+    transform: perspective(900px) rotateY(10deg) translateY(-8px);
+    box-shadow: -10px 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.member-photo {
+    position: relative;
+    overflow: hidden;
+}
+
+.member-photo img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: opacity 0.4s;
+}
+
+.member-card h3 {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #222;
+    transition: color 0.4s;
+}
+
+.member-card p {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #666;
+    transition: color 0.4s;
+}
+
+/*=====================================================
+ Social icons 
+=====================================================*/
+.member-social {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #b30000;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+}
+
+.member-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+    color: white;
+}
+
+.member-social a:hover {
+    background-color: gold;
+    color: #b30000;
+}
+
+/* =====================================================
+ Focus state
+===================================================== */
+.member-card:focus,
+.member-card:focus-within {
+    background-color: #b30000;
+}
+
+.member-card:focus img,
+.member-card:focus-within img {
+    opacity: 0.6;
+}
+
+.member-card:focus h3,
+.member-card:focus-within h3,
+.member-card:focus p,
+.member-card:focus-within p {
+    color: gold;
+}
+
+.member-card:focus .member-social,
+.member-card:focus-within .member-social {
+    transform: translateX(0);
+    background-color: rgba(179, 0, 0, 0.9);
+}
+
+
+/* =====================================================
+   OUR STAFF 
+   ===================================================== */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.news-card {
+    padding: 15px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid #b30000;
+    border-radius: 6px;
+    transition: 0.4s;
+}
+
+.news-card:hover {
+    background-color: #b30000;
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.news-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.news-meta {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #b30000;
+    transition: color 0.4s;
+}
+
+.news-card h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+    color: #222;
+    transition: color 0.4s;
+}
+
+.news-card p {
+    margin-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #666;
+    transition: color 0.4s;
+}
+
+.news-card a {
+    font-size: 13px;
+    font-weight: bold;
+    color: #b30000;
+    transition: color 0.4s;
+}
+
+.news-card:hover .news-meta,
+.news-card:hover h3,
+.news-card:hover a {
+    color: gold;
+}
+
+.news-card:hover p {
+    color: white;
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+.footer {
+    padding: 50px 8% 25px;
+    text-align: center;
+    color: white;
+    background-color: #b30000;
+}
+
+.footer-img {
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border: 3px solid gold;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.footer-info {
+    margin: 25px 0;
+}
+
+.footer-info p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.footer-info i {
+    margin-right: 8px;
+    color: gold;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.footer-social a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    color: #b30000;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background-color: gold;
+    transform: translateY(-4px) rotate(360deg);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.footer-copy {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffd6d6;
+}
